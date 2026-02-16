@@ -1,7 +1,7 @@
 [project]
 name = "nf_key_extractor"
 version = "0.1.0"
-description = "Extrator automático de chave de acesso de notas fiscais eletrônicas (NF-e/NFC-e/CT-e)"
+description = "Extrator automático de chave de acesso de notas fiscais eletrônicas (NFe/NFC-e/CT-e)"
 readme = "README.md"
 requires-python = ">=3.12"
 license = { text = "MIT" }
@@ -11,6 +11,8 @@ authors = [
 keywords = ["nf-e", "nota-fiscal", "chave-acesso", "sefaz"]
 dependencies = [
     "alembic>=1.18.3",
+    "pydantic-settings>=2.13.0",
+    "pymupdf>=1.27.1",
     "streamlit>=1.53.1",
 ]
 
